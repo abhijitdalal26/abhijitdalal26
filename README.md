@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/spider-dark.svg">
+    <img src="./assets/spider-light.svg" width="100%" alt="A spider swinging and climbing on a silk thread" />
+  </picture>
+</p>
+
 <h1 align="center">Hi, I'm Abhijit 👋</h1>
 
 <p align="center">
@@ -18,72 +25,22 @@
       <img src="https://api.iconify.design/simple-icons/x.svg?color=%23111111" width="28" height="28" />
     </picture>
   </a>&nbsp;&nbsp;
+  <a href="https://abhijitdalal.substack.com/">
+    <img src="https://api.iconify.design/simple-icons/substack.svg?color=%23FF6719" width="28" height="28" />
+  </a>&nbsp;&nbsp;
   <a href="https://www.kaggle.com/abhijitdalal26">
     <img src="https://api.iconify.design/simple-icons/kaggle.svg?color=%2320BEFF" width="28" height="28" />
   </a>
 </p>
 
-### About
+Engineering student at VJTI, Mumbai. I love working with neural networks, training models, and solving real-world problems: mostly software that meets the physical world, like mobile apps, ML systems, and hardware.
 
-I enjoy turning ideas into working systems. building stuff, alongside a CubeSat engineering project and some ML side projects.
+I enjoy turning ideas into working systems, building stuff alongside a CubeSat engineering project and some ML side projects.
 
-Interested in machine learning, LLMs, embeddings, and reinforcement learning.
+I'm collecting stories. Currently deep in LLMs, embeddings, RL, and agentic coding. I write about history, science, technology, and AI on [Substack](https://abhijitdalal.substack.com/).
 
-### Tech Stack
+`Python` `PyTorch` `Kotlin` `Next.js` `FAISS` `pgvector` `OpenCV` `AI Agents`
 
-<table>
-<tr>
-  <td valign="top" width="200"><strong>Mobile</strong></td>
-  <td>
-    <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
-    <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" />
-    <img src="https://img.shields.io/badge/Jetpack%20Compose-4630EB?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
-    <img src="https://img.shields.io/badge/CameraX-4630EB?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Material3-757575?style=for-the-badge&logo=materialdesign&logoColor=white" />
-  </td>
-</tr>
-<tr>
-  <td valign="top"><strong>Machine Learning</strong></td>
-  <td>
-    <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-    <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-    <img src="https://img.shields.io/badge/Stable--Baselines3%20(RL%20library)-000000?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/Unity%20ML--Agents-110000?style=for-the-badge&logo=unity&logoColor=white" />
-    <img src="https://img.shields.io/badge/nanoGPT-7F44CC?style=for-the-badge" />
-  </td>
-</tr>
-<tr>
-  <td valign="top"><strong>LLMs, Embeddings & Vector Search</strong></td>
-  <td>
-    <img src="https://img.shields.io/badge/Sentence%20Transformers-8A2BE2?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/bge--large%20%2F%20bge--reranker-4E90C7?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/FAISS-F72612?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/pgvector%20(HNSW)-336791?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/CLIP%20%2F%20SigLIP2-6B5B9A?style=for-the-badge" />
-  </td>
-</tr>
-<tr>
-  <td valign="top"><strong>Computer Vision & OCR</strong></td>
-  <td>
-    <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
-    <img src="https://img.shields.io/badge/YOLO11-3F4F81?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-    <img src="https://img.shields.io/badge/PaddleOCR-00A8E8?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/ImageHash-4E90C7?style=for-the-badge" />
-  </td>
-</tr>
-<tr>
-  <td valign="top"><strong>Full Stack</strong></td>
-  <td>
-    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-    <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-    <img src="https://img.shields.io/badge/FastAPI-008300?style=for-the-badge&logo=fastapi&logoColor=white" />
-    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-    <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-    <img src="https://img.shields.io/badge/Cloudflare%20R2-8685C7?style=for-the-badge" />
-  </td>
-</tr>
-</table>
+<p align="center">
+  <sub>thanks for swinging by · now go <a href="https://github.com/abhijitdalal26">crawl my GitHub</a> 🕷️</sub>
+</p>
