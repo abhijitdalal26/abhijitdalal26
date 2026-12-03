@@ -1,11 +1,10 @@
-<p align="center">
+<h1 align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/spider-dark.svg">
     <img src="./assets/spider-light.svg" width="100%" alt="A spider swinging and climbing on a silk thread" />
   </picture>
-</p>
-
-<h1 align="center">Hi, I'm Abhijit 👋</h1>
+  <br>Hi, I'm Abhijit 👋
+</h1>
 
 <p align="center">
   <a href="https://abhijitdalal.com">
@@ -42,5 +41,5 @@ I'm collecting stories. Currently deep in LLMs, embeddings, RL, and agentic codi
 `Python` `PyTorch` `Kotlin` `Next.js` `FAISS` `pgvector` `OpenCV` `AI Agents`
 
 <p align="center">
-  <sub>thanks for swinging by · now go <a href="https://github.com/abhijitdalal26">crawl my GitHub</a> 🕷️</sub>
+  <sub>thanks for swinging by · now go <a href="https://github.com/abhijitdalal26?tab=repositories">crawl my GitHub</a> 🕷️</sub>
 </p>

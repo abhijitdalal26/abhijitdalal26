@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 115" width="840" height="115">
-  <g transform="translate(700,0)">
+  <g transform="translate(420,0)">
     <g>
       <animateTransform attributeName="transform" type="rotate" values="-3.4 0 0;3.4 0 0;-3.4 0 0" keyTimes="0;.5;1" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" dur="4.4s" repeatCount="indefinite"/>
       <line x1="0" y1="0" x2="0" y2="88" stroke="#3f4c63" stroke-width="1.4"/>
