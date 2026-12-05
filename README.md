@@ -10,11 +10,13 @@
   <a href="https://www.kaggle.com/abhijitdalal26"><img src="https://api.iconify.design/simple-icons/kaggle.svg?color=%2320BEFF" alt="Kaggle" width="28" height="28" /></a>
 </p>
 
-Electronics engineering student at VJTI, Mumbai. I like training neural networks and building software that meets the physical world: mobile apps, ML systems and hardware.
+I'm a Engineering student from VJTI, Mumbai, with a minor in AI/ML. I enjoy taking ideas from a rough concept to a working product - figuring things out, experimenting with technologies, integrating systems, and enjoying the process.
 
-Right now that means a CubeSat project, some ML side projects, and going deep on LLMs, embeddings, RL and agentic coding.
+I'm particularly interested in Artificial Intelligence, LLMs, AI Agents, Machine Learning, Computer Vision, embeddings and Software Engineering.
 
-I'm also collecting stories. I write about history, science, technology and AI on [Substack](https://abhijitdalal.substack.com/).
+I don't like limiting myself to one layer of technology. Whether it's building an AI-powered application, integrating hardware components, deploying ML models, or figuring out how different systems communicate, I enjoy working across the entire stack.
+
+I write about history, science, technology and AI on [Substack](https://abhijitdalal.substack.com/).
 
 `Python` `PyTorch` `Kotlin` `Next.js` `FAISS` `pgvector` `OpenCV` `AI Agents`
 
