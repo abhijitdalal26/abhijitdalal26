@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 260" width="120" height="260">
+  <g transform="translate(60,0)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" values="-3.4 0 0;3.4 0 0;-3.4 0 0" keyTimes="0;.5;1" calcMode="spline" keySplines="0.42 0 0.58 1;0.42 0 0.58 1" dur="4.4s" repeatCount="indefinite"/>
+      <line x1="0" y1="0" x2="0" y2="152" stroke="#7d8590" stroke-width="1.3">
+        <animate attributeName="y2" values="152;152;212;212;152;152" keyTimes="0;.18;.42;.58;.82;1" calcMode="spline" keySplines="0.5 0.5 0.5 0.5;0.42 0 0.58 1;0.5 0.5 0.5 0.5;0.42 0 0.58 1;0.5 0.5 0.5 0.5" dur="10s" repeatCount="indefinite"/>
+      </line>
+      <circle cx="0" cy="0" r="2.2" fill="#7d8590"/>
+      <g transform="translate(0,140)">
+        <animateTransform attributeName="transform" type="translate" values="0 140;0 140;0 200;0 200;0 140;0 140" keyTimes="0;.18;.42;.58;.82;1" calcMode="spline" keySplines="0.5 0.5 0.5 0.5;0.42 0 0.58 1;0.5 0.5 0.5 0.5;0.42 0 0.58 1;0.5 0.5 0.5 0.5" dur="10s" repeatCount="indefinite"/>
+        <g transform="scale(1.25)">
+        <g fill="none" stroke="#c92d2d" stroke-width="1.7" stroke-linecap="round">
+          <g><animateTransform attributeName="transform" type="rotate" values="0 0 13;0 0 13;6 0 13;-6 0 13;6 0 13;-6 0 13;6 0 13;-6 0 13;6 0 13;0 0 13;0 0 13;6 0 13;-6 0 13;6 0 13;-6 0 13;6 0 13;-6 0 13;6 0 13;0 0 13;0 0 13" keyTimes="0;0.18;0.21;0.24;0.27;0.3;0.33;0.36;0.39;0.42;0.58;0.61;0.64;0.67;0.7;0.73;0.76;0.79;0.82;1" dur="10s" repeatCount="indefinite"/><path d="M 4.5 8 Q 13 -2 20 -7"/><path d="M 5.5 11 Q 15 8 23 11"/><path d="M 5 15 Q 14 20 21 27"/><path d="M 3.5 18 Q 9 29 13 35"/></g>
+          <g><animateTransform attributeName="transform" type="rotate" values="0 0 13;0 0 13;-6 0 13;6 0 13;-6 0 13;6 0 13;-6 0 13;6 0 13;-6 0 13;0 0 13;0 0 13;-6 0 13;6 0 13;-6 0 13;6 0 13;-6 0 13;6 0 13;-6 0 13;0 0 13;0 0 13" keyTimes="0;0.18;0.21;0.24;0.27;0.3;0.33;0.36;0.39;0.42;0.58;0.61;0.64;0.67;0.7;0.73;0.76;0.79;0.82;1" dur="10s" repeatCount="indefinite"/><path d="M -4.5 8 Q -13 -2 -20 -7"/><path d="M -5.5 11 Q -15 8 -23 11"/><path d="M -5 15 Q -14 20 -21 27"/><path d="M -3.5 18 Q -9 29 -13 35"/></g>
+        </g>
+        <!-- abdomen -->
+        <ellipse cx="0" cy="23.5" rx="7.2" ry="10.5" fill="#e23636"/>
+        <ellipse cx="0" cy="27" rx="4.5" ry="6.5" fill="#c92d2d" opacity="0.55"/>
+        <!-- cephalothorax -->
+        <ellipse cx="0" cy="11" rx="5.2" ry="5.8" fill="#e23636"/>
+        <!-- eyes -->
+        <circle cx="-2.4" cy="9.5" r="1.3" fill="#ffffff"/>
+        <circle cx="2.4" cy="9.5" r="1.3" fill="#ffffff"/>
+        <circle cx="-4.2" cy="12.8" r="0.8" fill="#ffffff"/>
+        <circle cx="4.2" cy="12.8" r="0.8" fill="#ffffff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
